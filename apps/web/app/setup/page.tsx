@@ -1,3 +1,4 @@
+// Modified for the Prep AI fork; upstream attribution is preserved in NOTICE.
 import Link from "next/link";
 import { isR2Configured, isSupabaseConfigured } from "@/lib/env";
 import { getUser } from "@/lib/supabase/server";
@@ -28,7 +29,7 @@ export default async function SetupPage() {
     <main className="mx-auto max-w-[720px] px-6 py-12">
       <header className="flex items-center justify-between">
         <Link href="/" className="no-underline">
-          <Eyebrow>DeepInterview</Eyebrow>
+          <Eyebrow>Prep AI</Eyebrow>
         </Link>
         <div className="flex items-center gap-3">
           <LanguageToggle />

@@ -1,3 +1,4 @@
+// Modified for the Prep AI fork; upstream attribution is preserved in NOTICE.
 import Link from "next/link";
 import { AlertTriangle } from "lucide-react";
 import { type ScoreCard, type InterviewContext } from "@deepinterview/shared";
@@ -198,7 +199,7 @@ function StatusShell({ children }: { children: React.ReactNode }) {
     <main className="mx-auto max-w-[920px] px-6 py-12">
       <header className="flex items-center justify-between">
         <Link href="/" className="no-underline">
-          <Eyebrow>DeepInterview</Eyebrow>
+          <Eyebrow>Prep AI</Eyebrow>
         </Link>
       </header>
       <div className="mt-16 flex justify-center">{children}</div>
@@ -380,7 +381,7 @@ export default async function ReportPage({
       {/* Header */}
       <header className="flex items-center justify-between">
         <Link href="/" className="no-underline">
-          <Eyebrow>DeepInterview</Eyebrow>
+          <Eyebrow>Prep AI</Eyebrow>
         </Link>
         {loaded.state === "sample" && (
           <Badge variant="outline">Preview (sample data)</Badge>

@@ -1,3 +1,4 @@
+// Modified for Prep AI: reference the fork repository.
 import { Star } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Eyebrow } from "@/components/ui/eyebrow";
@@ -52,8 +53,8 @@ export function OpenSource() {
               </span>
               {"\n"}
               <span className="text-[#7C84F2]">$</span> git clone
-              github.com/ngoanpv/DeepInterview{"\n"}
-              <span className="text-[#7C84F2]">$</span> cd DeepInterview{"\n"}
+              github.com/saikiran-1508/Prep-AI{"\n"}
+              <span className="text-[#7C84F2]">$</span> cd Prep-AI{"\n"}
               <span className="text-[#7C84F2]">$</span> docker compose up{"\n"}
               <span className="text-[#5BBF8B]">
                 ✓ web → http://localhost:3000

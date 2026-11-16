@@ -1,3 +1,4 @@
+// Modified for the Prep AI fork; upstream attribution is preserved in NOTICE.
 import Link from "next/link";
 import { RefreshCw, ArrowRight } from "lucide-react";
 import { Eyebrow } from "@/components/ui/eyebrow";
@@ -86,7 +87,7 @@ export default async function PrepPage({
       {/* Header */}
       <header className="flex items-center justify-between">
         <Link href="/" className="no-underline">
-          <Eyebrow>DeepInterview</Eyebrow>
+          <Eyebrow>Prep AI</Eyebrow>
         </Link>
         <div className="flex items-center gap-3">
           {isSample && <Badge variant="outline">Preview (sample data)</Badge>}

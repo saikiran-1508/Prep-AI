@@ -1,3 +1,4 @@
+// Modified for the Prep AI fork; upstream attribution is preserved in NOTICE.
 import Link from "next/link";
 import { features } from "@deepinterview/ee";
 import { Container } from "@/components/ui/container";
@@ -20,7 +21,7 @@ export function Nav() {
         <a href="#top" className="flex items-center gap-[9px]">
           <BrandMark size={22} />
           <span className="text-[17px] font-semibold tracking-[-0.01em]">
-            DeepInterview
+            Prep AI
           </span>
         </a>
 

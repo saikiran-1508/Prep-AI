@@ -1,6 +1,7 @@
+// Modified for the Prep AI fork: product identity and sharing preview.
 import { ImageResponse } from "next/og";
 
-export const alt = "DeepInterview — Practice the interview out loud";
+export const alt = "Prep AI — A little more ready, every day";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -24,12 +25,12 @@ export default function OpengraphImage() {
           fontSize: 26,
           letterSpacing: "0.16em",
           textTransform: "uppercase",
-          color: "#4338CA",
+          color: "#41634D",
           fontFamily: "monospace",
           marginBottom: 28,
         }}
       >
-        OPEN-SOURCE AI INTERVIEWER
+        YOUR INTERVIEW PRACTICE PARTNER
       </div>
       <div
         style={{
@@ -40,7 +41,7 @@ export default function OpengraphImage() {
           letterSpacing: "-0.02em",
         }}
       >
-        DeepInterview
+        Prep AI
       </div>
       <div
         style={{
@@ -51,7 +52,7 @@ export default function OpengraphImage() {
           maxWidth: 900,
         }}
       >
-        Practice the interview out loud, then pass the real one.
+        A little more ready, every day, then pass the real one.
       </div>
     </div>,
     { ...size },

@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* Modified for Prep AI: system fonts keep local and production builds offline. */
+:root {
+  --font-inter: "Segoe UI", Arial, sans-serif;
+  --font-fraunces: Georgia, "Times New Roman", serif;
+  --font-jetbrains: Consolas, "Courier New", monospace;
+}
+
 @theme {
   --color-paper: #fbfaf8;
   --color-panel: #ffffff;

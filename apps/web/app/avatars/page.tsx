@@ -1,12 +1,13 @@
+// Modified for the Prep AI fork; upstream attribution is preserved in NOTICE.
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { AvatarGallery } from "@/components/avatar/avatar-gallery";
 
 export const metadata: Metadata = {
-  title: "Avatar system · DeepInterview",
+  title: "Avatar system · Prep AI",
   description:
-    "Preview the DeepInterview avatar personas and their idle ⇄ speaking states.",
+    "Preview the Prep AI avatar personas and their idle ⇄ speaking states.",
 };
 
 /**
@@ -19,7 +20,7 @@ export default function AvatarsPage() {
     <main className="mx-auto max-w-[1080px] px-6 py-12">
       <header className="flex items-center justify-between">
         <Link href="/" className="no-underline">
-          <Eyebrow>DeepInterview</Eyebrow>
+          <Eyebrow>Prep AI</Eyebrow>
         </Link>
       </header>
 
