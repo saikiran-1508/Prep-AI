@@ -1,3 +1,4 @@
+// Modified for Prep AI: conversational practice contracts and validation.
 import type { ZodType } from "zod";
 import * as A from "./answer";
 import * as Api from "./api";
@@ -11,8 +12,17 @@ import * as Q from "./question";
 import * as R from "./room";
 import * as S from "./score";
 import * as Coach from "./coach";
+import * as Practice from "./practice";
 
 export const SCHEMAS: Record<string, ZodType> = {
+  PracticeConfig: Practice.PracticeConfigSchema,
+  PracticeTurn: Practice.PracticeTurnSchema,
+  PracticeFinding: Practice.PracticeFindingSchema,
+  PracticeDrill: Practice.PracticeDrillSchema,
+  PracticeFeedback: Practice.PracticeFeedbackSchema,
+  PracticeSession: Practice.PracticeSessionSchema,
+  PracticeReply: Practice.PracticeReplySchema,
+  PracticeDecision: Practice.PracticeDecisionSchema,
   Project: C.ProjectSchema,
   Education: C.EducationSchema,
   CandidateProfile: C.CandidateProfileSchema,

@@ -1,3 +1,4 @@
+// Modified for Prep AI: conversational practice contracts and validation.
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -61,7 +62,8 @@ describe("LocalizedText en-required invariant", () => {
 });
 
 describe("SCHEMAS registry", () => {
-  it("has exactly 32 entries", () => {
-    expect(Object.keys(SCHEMAS)).toHaveLength(32);
+  it("registers the interview and conversational practice contracts", () => {
+    expect(Object.keys(SCHEMAS)).toHaveLength(40);
+    expect(SCHEMAS.PracticeSession).toBeDefined();
   });
 });

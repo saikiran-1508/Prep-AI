@@ -1,3 +1,4 @@
+// Modified for Prep AI: conversational practice contracts and validation.
 export * from "./primitives";
 export * from "./candidate";
 export * from "./job";
@@ -12,3 +13,4 @@ export * from "./room";
 export * from "./api";
 export * from "./samples";
 export { SCHEMAS } from "./registry";
+export * from "./practice";

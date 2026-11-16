@@ -12,6 +12,8 @@ from typing import Annotated, Literal
 
 from pydantic import AfterValidator, BaseModel, ConfigDict, Field
 
+from . import practice_models as _practice
+
 LANGUAGES = ("en", "vi", "es", "zh", "hi", "id", "pt", "fr", "de", "ja")
 Language = Literal["en", "vi", "es", "zh", "hi", "id", "pt", "fr", "de", "ja"]
 Section = Literal["intro", "behavioral", "technical", "coding", "wrap"]
@@ -380,3 +382,9 @@ MODELS: dict[str, type[BaseModel]] = {
     "KbQueryRequest": KbQueryRequest,
     "KbQueryResponse": KbQueryResponse,
 }
+
+# Modified for the conversational-practice fork: extend the parity registry.
+MODELS.update({name: getattr(_practice, name) for name in (
+    "PracticeConfig", "PracticeTurn", "PracticeFinding", "PracticeDrill",
+    "PracticeFeedback", "PracticeSession", "PracticeReply", "PracticeDecision",
+)})

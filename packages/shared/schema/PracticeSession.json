@@ -1,0 +1,312 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "config": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "general",
+            "technical",
+            "behavioral",
+            "project",
+            "resume"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "intern",
+            "junior",
+            "mid",
+            "senior",
+            "staff",
+            "principal"
+          ]
+        },
+        "topics": {
+          "default": [],
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        },
+        "duration_min": {
+          "default": 15,
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 45
+        },
+        "resume": {
+          "default": "",
+          "type": "string",
+          "maxLength": 20000
+        },
+        "job_description": {
+          "default": "",
+          "type": "string",
+          "maxLength": 12000
+        }
+      },
+      "required": [
+        "mode",
+        "role",
+        "level"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "complete"
+      ]
+    },
+    "engine": {
+      "type": "string",
+      "enum": [
+        "demo",
+        "model"
+      ]
+    },
+    "turns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "interviewer",
+              "candidate"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "topic_index": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "question",
+              "followup",
+              "clarification",
+              "answer",
+              "skip",
+              "closing"
+            ]
+          },
+          "created_at": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "role",
+          "text",
+          "topic_index",
+          "kind",
+          "created_at"
+        ]
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "topic_index": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "probe_depth": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "started_at": {
+      "type": "string"
+    },
+    "feedback": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "summary": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2000
+            },
+            "score": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 5
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "strengths": {
+              "maxItems": 6,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  },
+                  "detail": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000
+                  },
+                  "turn_ids": {
+                    "maxItems": 12,
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 9007199254740991
+                    }
+                  }
+                },
+                "required": [
+                  "title",
+                  "detail",
+                  "turn_ids"
+                ]
+              }
+            },
+            "gaps": {
+              "maxItems": 6,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  },
+                  "detail": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000
+                  },
+                  "turn_ids": {
+                    "maxItems": 12,
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 9007199254740991
+                    }
+                  }
+                },
+                "required": [
+                  "title",
+                  "detail",
+                  "turn_ids"
+                ]
+              }
+            },
+            "drills": {
+              "maxItems": 6,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  },
+                  "prompt": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000
+                  },
+                  "guidance": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2000
+                  }
+                },
+                "required": [
+                  "title",
+                  "prompt",
+                  "guidance"
+                ]
+              }
+            }
+          },
+          "required": [
+            "summary",
+            "score",
+            "strengths",
+            "gaps",
+            "drills"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "feedback_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "ready",
+        "unavailable"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "config",
+    "status",
+    "engine",
+    "turns",
+    "topics",
+    "topic_index",
+    "probe_depth",
+    "revision",
+    "started_at",
+    "feedback",
+    "feedback_status"
+  ]
+}

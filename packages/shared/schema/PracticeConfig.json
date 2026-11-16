@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "general",
+        "technical",
+        "behavioral",
+        "project",
+        "resume"
+      ]
+    },
+    "role": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "intern",
+        "junior",
+        "mid",
+        "senior",
+        "staff",
+        "principal"
+      ]
+    },
+    "topics": {
+      "default": [],
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      }
+    },
+    "duration_min": {
+      "default": 15,
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 45
+    },
+    "resume": {
+      "default": "",
+      "type": "string",
+      "maxLength": 20000
+    },
+    "job_description": {
+      "default": "",
+      "type": "string",
+      "maxLength": 12000
+    }
+  },
+  "required": [
+    "mode",
+    "role",
+    "level"
+  ]
+}

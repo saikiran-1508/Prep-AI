@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "interviewer",
+        "candidate"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "topic_index": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "question",
+        "followup",
+        "clarification",
+        "answer",
+        "skip",
+        "closing"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "role",
+    "text",
+    "topic_index",
+    "kind",
+    "created_at"
+  ]
+}
