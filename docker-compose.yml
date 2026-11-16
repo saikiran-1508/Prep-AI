@@ -57,6 +57,10 @@ services:
       # .env localhost default, which would resolve to this container itself;
       # unset, the agent silently falls back to the offline mock).
       - LIGHTRAG_URL=http://lightrag:9621
+      # Modified for Prep AI: preserve practice sessions when containers are recreated.
+      - PRACTICE_DB_PATH=/data/practice.sqlite3
+    volumes:
+      - practice-data:/data
     env_file:
       - path: .env
         required: false
@@ -216,6 +220,7 @@ services:
     restart: unless-stopped
 
 volumes:
+  practice-data:
   # Model weights for the `local` profile — multi-GB, so they persist across
   # `docker compose down` and are never re-downloaded.
   ollama-models:

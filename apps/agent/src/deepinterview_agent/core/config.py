@@ -16,6 +16,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
+    # Conversational-practice fork: durable local sessions, independent of Supabase.
+    practice_db_path: str = ".deepinterview/practice.sqlite3"
+
     # --- provider selection (mock by default = fully offline) ----------------
     llm_provider: str = "mock"
     stt_provider: str = "mock"
