@@ -1,6 +1,8 @@
 # Dependencies
 node_modules/
 .pnpm-store/
+.uv-cache/
+apps/agent/.uv-cache/
 
 # Build output
 dist/
