@@ -12,6 +12,7 @@ import {
   LayoutDashboard,
   Plus,
   Sparkles,
+  TrendingUp,
 } from "lucide-react";
 import "./practice.css";
 
@@ -35,6 +36,12 @@ export function PracticeShell({
       label: "Practice interview",
       icon: AudioLines,
       active: pathname.startsWith("/practice"),
+    },
+    {
+      href: "/progress",
+      label: "Progress portfolio",
+      icon: TrendingUp,
+      active: pathname === "/progress",
     },
     {
       href: "/#history",
