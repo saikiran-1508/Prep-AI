@@ -9,6 +9,12 @@ remains available at `/setup`.
 
 - Responsive dashboard with actual session counts, assessed-score summaries,
   searchable history, and filters.
+- A `/progress` portfolio with previous interviews, their practice steps,
+  score history, and earlier/later answer evidence. Comparisons require the same
+  role, mode, experience, duration, and topics. Demo sessions are ungraded.
+  A separate fictional sample portfolio demonstrates the layout without adding
+  records to personal history. Restore missing browser history by pasting a
+  saved practice-session link from the same server.
 - General, technical, behavioral, project, and résumé-based practice modes.
   Résumé/JD input is optional except in the explicit résumé mode.
 - Role, experience, topics, and duration settings.
