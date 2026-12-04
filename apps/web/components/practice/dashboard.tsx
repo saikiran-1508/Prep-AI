@@ -104,6 +104,10 @@ export function Dashboard() {
   );
   return (
     <PracticeShell>
+      <Link href="/progress" className="p-back-link">
+        <TrendingUp size={16} aria-hidden />
+        View your progress portfolio and earlier interviews
+      </Link>
       <div className="practice-page-heading">
         <div>
           <div className="p-eyebrow">YOUR NEXT CHAPTER STARTS HERE</div>
